@@ -1,8 +1,27 @@
-let students = {
+let students = [ {
     name: "Kwabena",
     answers: ["A", "B", "C", "D", "E"],
     score: 0,
-}
+},
+
+{
+    name: "Elvis",
+    answers: ["C", "B", "C", "J", "E"],
+    score: 0,
+    },
+
+    {
+    name: "Evans",
+    answers: ["A", "B", "C", "D", "E", "H"],
+    score: 0,
+    },
+
+{
+    name: "Cecilia",
+    answers: ["A", "B", "C", "D", "E", "F", "G", "H", "I"],
+    score: 0,
+    }];
+
 let answers = ["A", "B", "D", "D", "E", "F", "G", "H", "I", "J"];
 
 function checkAnswers(answers, student) { 
@@ -16,6 +35,8 @@ function checkAnswers(answers, student) {
     }
     return score;
 }
-students.score = checkAnswers(answers, students.answers);
-console.log(`${students.name}'s score is ${students.score}/${answers.length}`);
-console.log(students.score)
+
+for (let i = 0; i < students.length; i++) {
+    if(students[i].score = checkAnswers(answers, students[i].answers));
+    console.log(`${students[i].name}'s score is ${students[i].score}/${answers.length}`);
+}
