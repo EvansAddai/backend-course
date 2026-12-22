@@ -1,0 +1,14 @@
+HTTP status codes
+500-server error
+404-not found
+403-forbidden-logged in but not allowed
+401-not logged in and unauthorised
+201-created,new thing was made
+200-ok, succces and here is your data
+
+HTTP methods
+post-create
+get-read
+patch-update part
+put-replace
+delete-remove
